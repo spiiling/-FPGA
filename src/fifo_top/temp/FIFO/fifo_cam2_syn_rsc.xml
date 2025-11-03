@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="fifo_cam2" Register="75" Alu="31" Lut="125" Bsram="1" Ssram="3" T_Register="75(75)" T_Alu="31(31)" T_Lut="125(125)" T_Bsram="1(1)" T_Ssram="3(3)"/>

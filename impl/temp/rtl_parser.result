@@ -1,0 +1,390 @@
+[
+ {
+  "InstFile" : "D:/cam_dv3/src/EXM_HSPI.v",
+  "InstLine" : 1,
+  "InstName" : "EXM_HSPI",
+  "ModuleFile" : "D:/cam_dv3/src/EXM_HSPI.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "EXM_HSPI",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/cam_dv3/src/EXM_HSPI.v",
+    "InstLine" : 438,
+    "InstName" : "m_crc16",
+    "ModuleFile" : "D:/cam_dv3/src/EXM_HSPI.v",
+    "ModuleLine" : 476,
+    "ModuleName" : "crc16_16b"
+   }
+  ]
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/fifo_top/video_fifo.v",
+  "InstLine" : 862,
+  "InstName" : "video_fifo",
+  "ModuleFile" : "D:/cam_dv3/src/fifo_top/video_fifo.v",
+  "ModuleLine" : 862,
+  "ModuleName" : "video_fifo",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/cam_dv3/src/fifo_top/video_fifo.v",
+    "InstLine" : 887,
+    "InstName" : "fifo_inst",
+    "ModuleFile" : "D:/cam_dv3/src/fifo_top/video_fifo.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "~fifo.video_fifo"
+   }
+  ]
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/gowin_pll/HSPI_PLL.v",
+  "InstLine" : 1,
+  "InstName" : "HSPI_PLL",
+  "ModuleFile" : "D:/cam_dv3/src/gowin_pll/HSPI_PLL.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "HSPI_PLL",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/cam_dv3/src/gowin_pll/HSPI_PLL.v",
+    "InstLine" : 21,
+    "InstName" : "u_pll",
+    "ModuleFile" : "D:/cam_dv3/src/gowin_pll/HSPI_PLL_mod.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "HSPI_PLL_MOD"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/gowin_pll/HSPI_PLL.v",
+    "InstLine" : 34,
+    "InstName" : "u_pll_init",
+    "ModuleFile" : "D:/cam_dv3/src/pll_init.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "PLL_INIT"
+   }
+  ]
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/gowin_ram16sdp/line_buffer_ram.v",
+  "InstLine" : 10,
+  "InstName" : "line_buffer_ram",
+  "ModuleFile" : "D:/cam_dv3/src/gowin_ram16sdp/line_buffer_ram.v",
+  "ModuleLine" : 10,
+  "ModuleName" : "line_buffer_ram"
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/lut_ov5640_rgb565_1280_720.v",
+  "InstLine" : 1,
+  "InstName" : "lut_ov5640_rgb565",
+  "ModuleFile" : "D:/cam_dv3/src/lut_ov5640_rgb565_1280_720.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "lut_ov5640_rgb565"
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/syn_gen.v",
+  "InstLine" : 13,
+  "InstName" : "syn_gen",
+  "ModuleFile" : "D:/cam_dv3/src/syn_gen.v",
+  "ModuleLine" : 13,
+  "ModuleName" : "syn_gen"
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "D:/cam_dv3/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 967,
+    "InstName" : "DDRPLL_STOP_inst",
+    "ModuleFile" : "D:/cam_dv3/src/pll_mDRP_intf.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "pll_mDRP_intf"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 147,
+    "InstName" : "Gowin_PLL_m0",
+    "ModuleFile" : "D:/cam_dv3/src/gowin_pll/DDR_PLL_60K.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "DDR_PLL"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 202,
+    "InstName" : "lut_final_transplant_m0",
+    "ModuleFile" : "D:/cam_dv3/src/lut_custom_v3_ov5640.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "lut_final_transplant"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 207,
+    "InstName" : "i2c_config_m0",
+    "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "i2c_config",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+      "InstLine" : 101,
+      "InstName" : "i2c_master_top_m0",
+      "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "i2c_master_top",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+        "InstLine" : 232,
+        "InstName" : "byte_controller",
+        "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+        "ModuleLine" : 75,
+        "ModuleName" : "i2c_master_byte_ctrl",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+          "InstLine" : 146,
+          "InstName" : "bit_controller",
+          "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_bit_ctrl.v",
+          "ModuleLine" : 143,
+          "ModuleName" : "i2c_master_bit_ctrl"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 230,
+    "InstName" : "lut_final_transplant_m1",
+    "ModuleFile" : "D:/cam_dv3/src/lut_custom_v3_ov5640.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "lut_final_transplant"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 235,
+    "InstName" : "i2c_config_m1",
+    "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "i2c_config",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+      "InstLine" : 101,
+      "InstName" : "i2c_master_top_m0",
+      "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "i2c_master_top",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+        "InstLine" : 232,
+        "InstName" : "byte_controller",
+        "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+        "ModuleLine" : 75,
+        "ModuleName" : "i2c_master_byte_ctrl",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+          "InstLine" : 146,
+          "InstName" : "bit_controller",
+          "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_bit_ctrl.v",
+          "ModuleLine" : 143,
+          "ModuleName" : "i2c_master_bit_ctrl"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 258,
+    "InstName" : "lut_final_transplant_m2",
+    "ModuleFile" : "D:/cam_dv3/src/lut_custom_v3_ov5640.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "lut_final_transplant"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 263,
+    "InstName" : "i2c_config_m2",
+    "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "i2c_config",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_config.v",
+      "InstLine" : 101,
+      "InstName" : "i2c_master_top_m0",
+      "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "i2c_master_top",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_top.v",
+        "InstLine" : 232,
+        "InstName" : "byte_controller",
+        "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+        "ModuleLine" : 75,
+        "ModuleName" : "i2c_master_byte_ctrl",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/cam_dv3/src/i2c_master/i2c_master_byte_ctrl.v",
+          "InstLine" : 146,
+          "InstName" : "bit_controller",
+          "ModuleFile" : "D:/cam_dv3/src/i2c_master/i2c_master_bit_ctrl.v",
+          "ModuleLine" : 143,
+          "ModuleName" : "i2c_master_bit_ctrl"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 283,
+    "InstName" : "cmos_8_16bit_m0",
+    "ModuleFile" : "D:/cam_dv3/src/cmos_8_16bit.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "cmos_8_16bit"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 325,
+    "InstName" : "cmos_8_16bit_m1",
+    "ModuleFile" : "D:/cam_dv3/src/cmos_8_16bit.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "cmos_8_16bit"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 343,
+    "InstName" : "cmos_8_16bit_m2",
+    "ModuleFile" : "D:/cam_dv3/src/cmos_8_16bit.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "cmos_8_16bit"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 392,
+    "InstName" : "u_cam2_fifo",
+    "ModuleFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+    "ModuleLine" : 806,
+    "ModuleName" : "fifo_cam2",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+      "InstLine" : 833,
+      "InstName" : "fifo_inst",
+      "ModuleFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "~fifo.fifo_cam2"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 419,
+    "InstName" : "u_cam3_fifo",
+    "ModuleFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+    "ModuleLine" : 806,
+    "ModuleName" : "fifo_cam2",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+      "InstLine" : 833,
+      "InstName" : "fifo_inst",
+      "ModuleFile" : "D:/cam_dv3/src/fifo_top/fifo_cam2.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "~fifo.fifo_cam2"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 448,
+    "InstName" : "vga_timing_m0",
+    "ModuleFile" : "D:/cam_dv3/src/vga_timing.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "vga_timing"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 904,
+    "InstName" : "Video_Frame_Buffer_Top_inst",
+    "ModuleFile" : "D:/cam_dv3/src/video_frame_buffer/Video_Frame_Buffer_Top.v",
+    "ModuleLine" : 3779,
+    "ModuleName" : "Video_Frame_Buffer_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/video_frame_buffer/Video_Frame_Buffer_Top.v",
+      "InstLine" : 3840,
+      "InstName" : "vfb_ddr3_wrapper_inst",
+      "ModuleFile" : "D:/cam_dv3/src/video_frame_buffer/Video_Frame_Buffer_Top.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "~vfb_ddr3_wrapper.Video_Frame_Buffer_Top"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 978,
+    "InstName" : "u_ddr3",
+    "ModuleFile" : "D:/cam_dv3/src/ddr3_memory_interface/DDR3MI_400M.v",
+    "ModuleLine" : 21932,
+    "ModuleName" : "DDR3MI",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/ddr3_memory_interface/DDR3MI_400M.v",
+      "InstLine" : 22017,
+      "InstName" : "gw3_top",
+      "ModuleFile" : "D:/cam_dv3/src/ddr3_memory_interface/DDR3MI_400M.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "~GW_DDR3_PHY_MC.DDR3MI"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 1062,
+    "InstName" : "u_tmds_pll",
+    "ModuleFile" : "D:/cam_dv3/src/gowin_pll/TMDS_PLL_60HZ.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "TMDS_PLL"
+   },
+   {
+    "InstFile" : "D:/cam_dv3/src/top.v",
+    "InstLine" : 1108,
+    "InstName" : "DVI_TX_Top_inst0",
+    "ModuleFile" : "D:/cam_dv3/src/dvi_tx/DVI_TX_Top.v",
+    "ModuleLine" : 1089,
+    "ModuleName" : "DVI_TX_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/cam_dv3/src/dvi_tx/DVI_TX_Top.v",
+      "InstLine" : 1120,
+      "InstName" : "rgb2dvi_inst",
+      "ModuleFile" : "D:/cam_dv3/src/dvi_tx/DVI_TX_Top.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "~rgb2dvi.DVI_TX_Top"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "InstFile" : "D:/cam_dv3/src/video_timing_check.v",
+  "InstLine" : 1,
+  "InstName" : "timing_check",
+  "ModuleFile" : "D:/cam_dv3/src/video_timing_check.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "timing_check"
+ }
+]

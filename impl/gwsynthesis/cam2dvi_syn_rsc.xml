@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="398" Alu="77" Lut="5636" MULTALU27X18="8" MULT12X12="5" MULTADDALU12X12="3" Bsram="6" Ssram="1280" T_Register="5264(398)" T_Alu="370(77)" T_Lut="11506(5636)" T_MULTALU27X18="8(8)" T_MULT12X12="5(5)" T_MULTADDALU12X12="3(3)" T_Bsram="28(6)" T_Ssram="1286(1280)">
+ <SubModule name="Gowin_PLL_m0"/>
+ <SubModule name="i2c_config_m0" Register="14" Lut="25" T_Register="126(14)" T_Alu="15(0)" T_Lut="794(25)">
+  <SubModule name="i2c_master_top_m0" Register="18" Lut="629" T_Register="112(18)" T_Alu="15(0)" T_Lut="769(629)">
+   <SubModule name="byte_controller" Register="23" Lut="48" T_Register="94(23)" T_Alu="15(0)" T_Lut="140(48)">
+    <SubModule name="bit_controller" Register="71" Alu="15" Lut="92" T_Register="71(71)" T_Alu="15(15)" T_Lut="92(92)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+ <SubModule name="i2c_config_m1" Register="14" Lut="25" T_Register="125(14)" T_Alu="15(0)" T_Lut="785(25)">
+  <SubModule name="i2c_master_top_m0" Register="17" Lut="621" T_Register="111(17)" T_Alu="15(0)" T_Lut="760(621)">
+   <SubModule name="byte_controller" Register="23" Lut="49" T_Register="94(23)" T_Alu="15(0)" T_Lut="139(49)">
+    <SubModule name="bit_controller" Register="71" Alu="15" Lut="90" T_Register="71(71)" T_Alu="15(15)" T_Lut="90(90)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+ <SubModule name="i2c_config_m2" Register="14" Lut="24" T_Register="125(14)" T_Alu="15(0)" T_Lut="794(24)">
+  <SubModule name="i2c_master_top_m0" Register="17" Lut="628" T_Register="111(17)" T_Alu="15(0)" T_Lut="770(628)">
+   <SubModule name="byte_controller" Register="23" Lut="48" T_Register="94(23)" T_Alu="15(0)" T_Lut="142(48)">
+    <SubModule name="bit_controller" Register="71" Alu="15" Lut="94" T_Register="71(71)" T_Alu="15(15)" T_Lut="94(94)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+ <SubModule name="cmos_8_16bit_m0" Register="28" Lut="3" T_Register="28(28)" T_Lut="3(3)"/>
+ <SubModule name="cmos_8_16bit_m1" Register="28" Lut="3" T_Register="28(28)" T_Lut="3(3)"/>
+ <SubModule name="cmos_8_16bit_m2" Register="28" Lut="3" T_Register="28(28)" T_Lut="3(3)"/>
+ <SubModule name="u_cam2_fifo" Register="73" Alu="10" Lut="94" Bsram="1" Ssram="3" T_Register="73(73)" T_Alu="10(10)" T_Lut="94(94)" T_Bsram="1(1)" T_Ssram="3(3)"/>
+ <SubModule name="u_cam3_fifo" Register="73" Alu="10" Lut="94" Bsram="1" Ssram="3" T_Register="73(73)" T_Alu="10(10)" T_Lut="94(94)" T_Bsram="1(1)" T_Ssram="3(3)"/>
+ <SubModule name="vga_timing_m0" Register="28" Lut="58" T_Register="28(28)" T_Lut="58(58)"/>
+ <SubModule name="Video_Frame_Buffer_Top_inst" Register="336" Alu="34" Lut="727" Bsram="8" T_Register="336(336)" T_Alu="34(34)" T_Lut="727(727)" T_Bsram="8(8)"/>
+ <SubModule name="u_ddr3" Register="3823" Alu="125" Lut="2286" Bsram="12" T_Register="3823(3823)" T_Alu="125(125)" T_Lut="2286(2286)" T_Bsram="12(12)"/>
+ <SubModule name="u_tmds_pll"/>
+ <SubModule name="DVI_TX_Top_inst0" Register="73" Alu="69" Lut="229" T_Register="73(73)" T_Alu="69(69)" T_Lut="229(229)"/>
+</Module>
